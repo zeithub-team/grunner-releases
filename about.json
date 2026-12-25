@@ -1,0 +1,190 @@
+{
+ "author": {
+  "name": "zeithub",
+  "text": {
+   "ru": "Делаю бесплатные программы для игр, стримов и работы за компьютером",
+   "en": "I make free programs for games, streams and everyday work at the computer",
+   "es": "Hago programas gratuitos para juegos, directos y el trabajo diario en el ordenador",
+   "de": "Ich mache kostenlose Programme für Spiele, Streams und die Arbeit am Computer",
+   "tr": "Oyunlar, yayınlar ve bilgisayarda günlük işler için ücretsiz programlar yapıyorum",
+   "zh": "我制作用于游戏、直播和日常电脑工作的免费软件",
+   "az": "Oyunlar, yayımlar və kompüterdə gündəlik iş üçün pulsuz proqramlar hazırlayıram",
+   "it": "Creo programmi gratuiti per giochi, dirette e lavoro quotidiano al computer",
+   "ka": "ვქმნი უფასო პროგრამებს თამაშებისთვის, სტრიმებისთვის და კომპიუტერთან სამუშაოდ"
+  }
+ },
+ "donate": [
+  {
+   "title": "DonationAlerts",
+   "url": "https://www.donationalerts.com/r/zeithub"
+  }
+ ],
+ "links": [
+  {
+   "title": "GitHub",
+   "url": "https://github.com/zeithub-team"
+  }
+ ],
+ "apps": [
+  {
+   "id": "grunner",
+   "name": "grunner",
+   "icon": "E7FC",
+   "color": "#00F5A0",
+   "repo": "zeithub-team/grunner-releases",
+   "asset": "zeithub.grunner.exe",
+   "text": {
+    "ru": "Всё для игр: запуск, буст, FPS, оверлей, клипы и голосовая связь",
+    "en": "Everything for games: launch, boost, FPS, overlay, clips and voice chat",
+    "es": "Todo para jugar: inicio, boost, FPS, overlay, clips y chat de voz",
+    "de": "Alles fürs Spielen: Start, Boost, FPS, Overlay, Clips und Sprachchat",
+    "tr": "Oyunlar için her şey: başlatma, boost, FPS, overlay, klipler ve sesli sohbet",
+    "zh": "游戏所需的一切：启动、加速、FPS、悬浮窗、剪辑和语音",
+    "az": "Oyunlar üçün hər şey: başlatma, boost, FPS, overley, kliplər və səsli əlaqə",
+    "it": "Tutto per i giochi: avvio, boost, FPS, overlay, clip e chat vocale",
+    "ka": "ყველაფერი თამაშებისთვის: გაშვება, ბუსტი, FPS, ოვერლეი, კლიპები და ხმოვანი კავშირი"
+   }
+  },
+  {
+   "id": "sattella",
+   "name": "sattella",
+   "icon": "E93E",
+   "color": "#A06BFF",
+   "repo": "zeithub-team/sattella-releases",
+   "asset": "zeithub.sattella-setup.exe",
+   "text": {
+    "ru": "Программа для стрима: сцены, эфир и чат в одном окне",
+    "en": "A streaming program: scenes, live and chat in one window",
+    "es": "Un programa para directos: escenas, emisión y chat en una ventana",
+    "de": "Ein Streaming-Programm: Szenen, Livestream und Chat in einem Fenster",
+    "tr": "Yayın programı: sahneler, canlı yayın ve sohbet tek pencerede",
+    "zh": "直播软件：场景、直播和聊天集中在一个窗口",
+    "az": "Yayım proqramı: səhnələr, efir və çat bir pəncərədə",
+    "it": "Un programma per le dirette: scene, live e chat in una finestra",
+    "ka": "პროგრამა სტრიმისთვის: სცენები, ეთერი და ჩატი ერთ ფანჯარაში"
+   }
+  },
+  {
+   "id": "otto",
+   "name": "otto",
+   "icon": "E943",
+   "color": "#2EC5FF",
+   "repo": "zeithub-team/otto",
+   "asset": "setup*.exe",
+   "text": {
+    "ru": "Студия программирования с ИИ, работает с любыми моделями",
+    "en": "An AI coding studio that works with any model",
+    "es": "Un estudio de programación con IA que funciona con cualquier modelo",
+    "de": "Ein KI-Programmierstudio, das mit jedem Modell arbeitet",
+    "tr": "Her modelle çalışan yapay zekâlı kodlama stüdyosu",
+    "zh": "支持任意模型的 AI 编程工作室",
+    "az": "İstənilən modellə işləyən süni intellektli proqramlaşdırma studiyası",
+    "it": "Uno studio di programmazione con IA che funziona con qualsiasi modello",
+    "ka": "AI პროგრამირების სტუდია, რომელიც ნებისმიერ მოდელთან მუშაობს"
+   },
+   "linux": [
+    {
+     "title": "AppImage",
+     "asset": "x86_64*.AppImage"
+    },
+    {
+     "title": "deb",
+     "asset": "amd64*.deb"
+    }
+   ]
+  },
+  {
+   "id": "panny",
+   "name": "panny",
+   "icon": "E7C4",
+   "color": "#FFC24D",
+   "repo": "zeithub-team/zeithub.panny",
+   "asset": "setup*.exe",
+   "text": {
+    "ru": "Док-панель для Windows: несколько панелей, папки и стили",
+    "en": "A dock for Windows: several docks, folders and styles",
+    "es": "Un dock para Windows: varios docks, carpetas y estilos",
+    "de": "Ein Dock für Windows: mehrere Docks, Ordner und Stile",
+    "tr": "Windows için dock: birden çok dock, klasörler ve stiller",
+    "zh": "Windows 程序坞：多个程序坞、文件夹和样式",
+    "az": "Windows üçün dok panel: bir neçə panel, qovluqlar və üslublar",
+    "it": "Un dock per Windows: più dock, cartelle e stili",
+    "ka": "დოკ-პანელი Windows-ისთვის: რამდენიმე პანელი, საქაღალდეები და სტილები"
+   }
+  },
+  {
+   "id": "nota",
+   "name": "nota",
+   "icon": "E8A5",
+   "color": "#5B8CFF",
+   "repo": "zeithub-team/zeithub.nota",
+   "asset": "setup*.exe",
+   "text": {
+    "ru": "Своё облако для документов: Word, Excel, PowerPoint и PDF в браузере",
+    "en": "Your own cloud for documents: Word, Excel, PowerPoint and PDF in the browser",
+    "es": "Tu propia nube de documentos: Word, Excel, PowerPoint y PDF en el navegador",
+    "de": "Deine eigene Dokumenten-Cloud: Word, Excel, PowerPoint und PDF im Browser",
+    "tr": "Belgeler için kendi bulutun: tarayıcıda Word, Excel, PowerPoint ve PDF",
+    "zh": "你自己的文档云：在浏览器中使用 Word、Excel、PowerPoint 和 PDF",
+    "az": "Sənədlər üçün öz buludun: brauzerdə Word, Excel, PowerPoint və PDF",
+    "it": "Il tuo cloud per i documenti: Word, Excel, PowerPoint e PDF nel browser",
+    "ka": "შენი ღრუბელი დოკუმენტებისთვის: Word, Excel, PowerPoint და PDF ბრაუზერში"
+   }
+  },
+  {
+   "id": "verdict",
+   "name": "verdict",
+   "icon": "E721",
+   "color": "#FF6B81",
+   "repo": "zeithub-team/verdict-releases",
+   "asset": "setup*.exe",
+   "text": {
+    "ru": "Ищет подозрительные движения прицела в записи игры. Работает на твоём ПК и ничего не доказывает, только подсказывает",
+    "en": "Looks for suspicious aim movement in a game recording. Works on your PC and proves nothing, it only gives leads",
+    "es": "Busca movimientos sospechosos de la mira en una grabación. Funciona en tu PC y no prueba nada, solo da pistas",
+    "de": "Sucht verdächtige Zielbewegungen in einer Spielaufnahme. Läuft auf deinem PC und beweist nichts, gibt nur Hinweise",
+    "tr": "Oyun kaydında şüpheli nişan hareketlerini arar. Bilgisayarında çalışır, kanıt değil yalnızca ipucu verir",
+    "zh": "在游戏录像中查找可疑的瞄准动作。在你的电脑上运行，仅提供线索，不作为证据",
+    "az": "Oyun yazısında şübhəli nişan hərəkətlərini axtarır. Kompüterində işləyir, sübut etmir, yalnız ipucu verir",
+    "it": "Cerca movimenti sospetti della mira in una registrazione. Funziona sul tuo PC e non prova nulla, dà solo indizi",
+    "ka": "ეძებს სამიზნის საეჭვო მოძრაობებს თამაშის ჩანაწერში. მუშაობს შენს კომპიუტერზე და არაფერს ამტკიცებს, მხოლოდ მინიშნებას იძლევა"
+   }
+  }
+ ],
+ "servers": [
+  {
+   "id": "nota",
+   "name": "nota server",
+   "platform": "Linux · Docker",
+   "url": "https://github.com/zeithub-team/zeithub.nota#readme",
+   "text": {
+    "ru": "Своё облако nota на своём сервере: файлы в браузере, шифрование, ссылки с паролем",
+    "en": "Your own nota cloud on your server: files in the browser, encryption, links with a password",
+    "es": "Tu propia nube nota en tu servidor: archivos en el navegador, cifrado, enlaces con contraseña",
+    "de": "Deine eigene nota-Cloud auf deinem Server: Dateien im Browser, Verschlüsselung, Links mit Passwort",
+    "tr": "Kendi sunucunda nota bulutu: tarayıcıda dosyalar, şifreleme, parolalı bağlantılar",
+    "zh": "在你自己的服务器上搭建 nota 云：浏览器访问文件、加密、带密码的链接",
+    "az": "Öz serverində nota buludu: brauzerdə fayllar, şifrələmə, parollu keçidlər",
+    "it": "Il tuo cloud nota sul tuo server: file nel browser, crittografia, link con password",
+    "ka": "შენი nota ღრუბელი შენს სერვერზე: ფაილები ბრაუზერში, დაშიფვრა, პაროლიანი ბმულები"
+   }
+  },
+  {
+   "id": "grunner",
+   "name": "grunner voice",
+   "platform": "Linux · Docker",
+   "url": "https://github.com/zeithub-team/grunner-voice-server#readme",
+   "text": {
+    "ru": "Свой сервер голоса и чата для grunner: каналы, аккаунты, подключение по IP",
+    "en": "Your own voice and chat server for grunner: channels, accounts, joining by IP",
+    "es": "Tu propio servidor de voz y chat para grunner: canales, cuentas, conexión por IP",
+    "de": "Dein eigener Sprach- und Chatserver für grunner: Kanäle, Konten, Verbindung per IP",
+    "tr": "grunner için kendi ses ve sohbet sunucun: kanallar, hesaplar, IP ile bağlantı",
+    "zh": "grunner 的自建语音和聊天服务器：频道、账号、通过 IP 连接",
+    "az": "grunner üçün öz səs və çat serverin: kanallar, hesablar, IP ilə qoşulma",
+    "it": "Il tuo server voce e chat per grunner: canali, account, connessione tramite IP",
+    "ka": "შენი ხმისა და ჩატის სერვერი grunner-ისთვის: არხები, ანგარიშები, დაკავშირება IP-ით"
+   }
+  }
+ ]
+}
