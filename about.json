@@ -65,6 +65,25 @@
    }
   },
   {
+   "id": "zont",
+   "name": "zont",
+   "icon": "E72E",
+   "color": "#1FD6BE",
+   "repo": "zeithub-team/zont-releases",
+   "asset": "zeithub.zont-setup.exe",
+   "text": {
+    "ru": "VPN для игр и всего компьютера: готовые списки и свои серверы",
+    "en": "VPN for games or the whole computer: ready lists and your own servers",
+    "es": "VPN para juegos o todo el equipo: listas preparadas y tus propios servidores",
+    "de": "VPN für Spiele oder den ganzen Computer: fertige Listen und eigene Server",
+    "tr": "Oyunlar veya tüm bilgisayar için VPN: hazır listeler ve kendi sunucuların",
+    "zh": "用于游戏或整台电脑的 VPN：现成列表和自己的服务器",
+    "az": "Oyunlar və ya bütün kompüter üçün VPN: hazır siyahılar və öz serverlərin",
+    "it": "VPN per i giochi o per tutto il computer: liste pronte e i tuoi server",
+    "ka": "VPN თამაშებისთვის ან მთელი კომპიუტერისთვის: მზა სიები და საკუთარი სერვერები"
+   }
+  },
+  {
    "id": "otto",
    "name": "otto",
    "icon": "E943",
