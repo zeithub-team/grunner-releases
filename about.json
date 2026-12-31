@@ -173,6 +173,37 @@
    }
   },
   {
+   "id": "annabele",
+   "name": "annabele",
+   "icon": "E790",
+   "color": "#FF6BD6",
+   "repo": "zeithub-team/annabele-releases",
+   "asset": "setup*.exe",
+   "text": {
+    "ru": "Студия на своём компьютере: картинки, видео, звук и 3D",
+    "en": "A studio on your own computer: pictures, video, sound and 3D",
+    "es": "Un estudio en tu propio ordenador: imágenes, vídeo, sonido y 3D",
+    "de": "Ein Studio auf dem eigenen Computer: Bilder, Video, Ton und 3D",
+    "tr": "Kendi bilgisayarında bir stüdyo: resim, video, ses ve 3D",
+    "zh": "在自己电脑上的工作室：图片、视频、声音和 3D",
+    "az": "Öz kompüterində studiya: şəkil, video, səs və 3D",
+    "it": "Uno studio sul tuo computer: immagini, video, audio e 3D",
+    "ka": "სტუდია საკუთარ კომპიუტერში: სურათები, ვიდეო, ხმა და 3D"
+   },
+   "release": {
+    "tag_name": "v0.2.2",
+    "published_at": "2026-12-31T22:22:21Z",
+    "assets": [
+     {
+      "name": "zeithub.annabele-setup-0.2.2.exe",
+      "browser_download_url": "https://github.com/zeithub-team/annabele-releases/releases/download/v0.2.2/zeithub.annabele-setup-0.2.2.exe",
+      "size": 298207533,
+      "digest": "sha256:60d96f02d75c49b60b842ef977dfebd0cbcb25aa5aebc248034d7936a6bdfdeb"
+     }
+    ]
+   }
+  },
+  {
    "id": "panny",
    "name": "panny",
    "icon": "E7C4",
