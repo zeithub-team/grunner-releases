@@ -148,26 +148,26 @@
     }
    ],
    "release": {
-    "tag_name": "v0.3.1",
-    "published_at": "2026-12-25T19:28:16Z",
+    "tag_name": "v0.4.0",
+    "published_at": "2026-12-31T22:25:15Z",
     "assets": [
      {
-      "name": "zeithub-otto-0.3.1-amd64.deb",
-      "browser_download_url": "https://github.com/zeithub-team/otto/releases/download/v0.3.1/zeithub-otto-0.3.1-amd64.deb",
-      "size": 93263704,
-      "digest": "sha256:945622beef405a9bacbc130eda02202b8967795f0bc7fe0995ad87859127d723"
+      "name": "zeithub-otto-0.4.0-amd64.deb",
+      "browser_download_url": "https://github.com/zeithub-team/otto/releases/download/v0.4.0/zeithub-otto-0.4.0-amd64.deb",
+      "size": 94106324,
+      "digest": "sha256:70c7c2c21e056ec758ca0958c908fba947a76488931ea4eab362e50475670197"
      },
      {
-      "name": "zeithub-otto-0.3.1-x86_64.AppImage",
-      "browser_download_url": "https://github.com/zeithub-team/otto/releases/download/v0.3.1/zeithub-otto-0.3.1-x86_64.AppImage",
-      "size": 125417976,
-      "digest": "sha256:f3000d3a5654e652548ce858fd98aebb482cb45b33c8335a7bd2770a915657ee"
+      "name": "zeithub-otto-0.4.0-x86_64.AppImage",
+      "browser_download_url": "https://github.com/zeithub-team/otto/releases/download/v0.4.0/zeithub-otto-0.4.0-x86_64.AppImage",
+      "size": 126208504,
+      "digest": "sha256:8a68c81dc1effb9c9c9c9892277ef7dcdb4c8e9f6fd017d624ea1c9b46c98a00"
      },
      {
-      "name": "zeithub-otto-setup-0.3.1.exe",
-      "browser_download_url": "https://github.com/zeithub-team/otto/releases/download/v0.3.1/zeithub-otto-setup-0.3.1.exe",
-      "size": 238135610,
-      "digest": "sha256:4bbcbebcb008035402d347846f0ea1aadbb8d7820f3278a0622500f425dfb2fe"
+      "name": "zeithub-otto-setup-0.4.0.exe",
+      "browser_download_url": "https://github.com/zeithub-team/otto/releases/download/v0.4.0/zeithub-otto-setup-0.4.0.exe",
+      "size": 251367738,
+      "digest": "sha256:2b7349cd7b1a257d16a8b6b07cdd6274d69c63ea91575a4bb7963fd3b1fa8b09"
      }
     ]
    }
