@@ -45,14 +45,14 @@
     "ka": "ყველაფერი თამაშებისთვის: გაშვება, ბუსტი, FPS, ოვერლეი, კლიპები და ხმოვანი კავშირი"
    },
    "release": {
-    "tag_name": "v2027.1.1.0057",
-    "published_at": "2026-12-31T22:08:45Z",
+    "tag_name": "v2027.1.1.0350",
+    "published_at": "2026-12-31T23:52:22Z",
     "assets": [
      {
-      "name": "zeithub.grunner.exe",
-      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.0057/zeithub.grunner.exe",
-      "size": 145742402,
-      "digest": "sha256:704d7d87027359e6b02ecabbbb349d5f48f484045333008af7dff8c1d6de07a4"
+      "name": "zeithub.grunner-setup.exe",
+      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.0350/zeithub.grunner-setup.exe",
+      "size": 218020700,
+      "digest": "sha256:e635cbf76541a105cd7bc7f72accad83f99fc28d803b149c7007c1c8ccb250a9"
      }
     ]
    }
