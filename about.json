@@ -191,20 +191,20 @@
     "ka": "დოკ-პანელი Windows-ისთვის: რამდენიმე პანელი, საქაღალდეები და სტილები"
    },
    "release": {
-    "tag_name": "v0.1.12",
-    "published_at": "2026-12-25T19:01:34Z",
+    "tag_name": "v0.2.4",
+    "published_at": "2026-12-31T22:27:08Z",
     "assets": [
      {
-      "name": "zeithub.panny-setup-0.1.12.exe",
-      "browser_download_url": "https://github.com/zeithub-team/zeithub.panny/releases/download/v0.1.12/zeithub.panny-setup-0.1.12.exe",
-      "size": 60825340,
-      "digest": "sha256:c36f2994be544af3f187a33b27e1624bdb0a57677901d355b08211574f8e4e1c"
+      "name": "zeithub.panny-setup-0.2.4.exe",
+      "browser_download_url": "https://github.com/zeithub-team/zeithub.panny/releases/download/v0.2.4/zeithub.panny-setup-0.2.4.exe",
+      "size": 61146185,
+      "digest": "sha256:466e2ebbaf50920a1c4888739f5773782cb5523df1bd206a6cd71c66b10a4d83"
      },
      {
       "name": "zeithub.panny.exe",
-      "browser_download_url": "https://github.com/zeithub-team/zeithub.panny/releases/download/v0.1.12/zeithub.panny.exe",
-      "size": 145549640,
-      "digest": "sha256:39bc44d09668bf9122c4c492f96c63a55d168546178deef25d8bc0db0cde0883"
+      "browser_download_url": "https://github.com/zeithub-team/zeithub.panny/releases/download/v0.2.4/zeithub.panny.exe",
+      "size": 145828166,
+      "digest": "sha256:70fa4d70c69b9535377d2d2d08c2a00bfee81471ece30ff032f5a91398bb54da"
      }
     ]
    }
@@ -228,14 +228,14 @@
     "ka": "შენი ღრუბელი დოკუმენტებისთვის: Word, Excel, PowerPoint და PDF ბრაუზერში"
    },
    "release": {
-    "tag_name": "v0.5.1",
-    "published_at": "2026-12-25T19:01:53Z",
+    "tag_name": "v0.6.1",
+    "published_at": "2026-12-31T22:27:06Z",
     "assets": [
      {
-      "name": "zeithub.nota-setup-0.5.1.exe",
-      "browser_download_url": "https://github.com/zeithub-team/zeithub.nota/releases/download/v0.5.1/zeithub.nota-setup-0.5.1.exe",
-      "size": 45737170,
-      "digest": "sha256:4de5cf37212cca53b866d3d8fcda21c1a34894df31344aa5cb37a0bf3d60d165"
+      "name": "zeithub.nota-setup-0.6.1.exe",
+      "browser_download_url": "https://github.com/zeithub-team/zeithub.nota/releases/download/v0.6.1/zeithub.nota-setup-0.6.1.exe",
+      "size": 64131266,
+      "digest": "sha256:323f1e45d11e2e159f6e7f9cfae6d470c1005b80ab080d3e8d72ccb4f4132d9a"
      }
     ]
    }
