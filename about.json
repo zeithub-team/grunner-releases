@@ -45,20 +45,20 @@
     "ka": "ყველაფერი თამაშებისთვის: გაშვება, ბუსტი, FPS, ოვერლეი, კლიპები და ხმოვანი კავშირი"
    },
    "release": {
-    "tag_name": "v2027.1.1.1907",
-    "published_at": "2027-01-01T15:09:01Z",
+    "tag_name": "v2027.1.1.2025",
+    "published_at": "2027-01-01T16:26:26Z",
     "assets": [
      {
       "name": "zeithub.grunner-setup.exe",
-      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.1907/zeithub.grunner-setup.exe",
+      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.2025/zeithub.grunner-setup.exe",
       "size": 218057564,
-      "digest": "sha256:3a8ba4f364ba160c6cc034346fad8db0e4acdb686e759df247dc89388c41eb75"
+      "digest": "sha256:11a577dea624efabeb3744569a7ee16a86c4ef8efcce37d3a255b1c0672e6b62"
      },
      {
       "name": "zeithub.grunner.exe",
-      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.1907/zeithub.grunner.exe",
+      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.2025/zeithub.grunner.exe",
       "size": 145934914,
-      "digest": "sha256:6bff363c52e2c304b02b1f1d6a0b64fb6c557bc4ada16be370a32e220aa7408c"
+      "digest": "sha256:e6d29db1be539b8b6747c13278f30fdf3ef9341ecd0580a7398b6ceeb738f8a5"
      }
     ]
    }
