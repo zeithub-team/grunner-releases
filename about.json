@@ -45,20 +45,20 @@
     "ka": "ყველაფერი თამაშებისთვის: გაშვება, ბუსტი, FPS, ოვერლეი, კლიპები და ხმოვანი კავშირი"
    },
    "release": {
-    "tag_name": "v2027.1.1.0350",
-    "published_at": "2026-12-31T23:52:22Z",
+    "tag_name": "v2027.1.1.1426",
+    "published_at": "2027-01-01T10:29:08Z",
     "assets": [
      {
       "name": "zeithub.grunner-setup.exe",
-      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.0350/zeithub.grunner-setup.exe",
-      "size": 218020700,
-      "digest": "sha256:e635cbf76541a105cd7bc7f72accad83f99fc28d803b149c7007c1c8ccb250a9"
+      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.1426/zeithub.grunner-setup.exe",
+      "size": 218032988,
+      "digest": "sha256:50a6a8c87d57504f14bca65215df23cc4c11738c7cae0babb442d16fc9b9b93f"
      },
      {
       "name": "zeithub.grunner.exe",
-      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.0350/zeithub.grunner.exe",
-      "size": 145898050,
-      "digest": "sha256:0c97abee17242ca2328ccc10ab2bcdb6abe3bdb1dcffe28a9f59c78fd28804b6"
+      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.1426/zeithub.grunner.exe",
+      "size": 145910338,
+      "digest": "sha256:c546c69da697f3b58d4227bfb38fce89d01a1c94f1e30140f3c0380ed1774ea9"
      }
     ]
    }
@@ -82,14 +82,14 @@
     "ka": "პროგრამა სტრიმისთვის: სცენები, ეთერი და ჩატი ერთ ფანჯარაში"
    },
    "release": {
-    "tag_name": "v0.2.0",
-    "published_at": "2026-12-26T15:49:05Z",
+    "tag_name": "v0.3.1",
+    "published_at": "2027-01-01T10:33:52Z",
     "assets": [
      {
       "name": "zeithub.sattella-setup.exe",
-      "browser_download_url": "https://github.com/zeithub-team/sattella-releases/releases/download/v0.2.0/zeithub.sattella-setup.exe",
-      "size": 129704547,
-      "digest": "sha256:4d6feaa00b66405d14ed08699963bc25f840833addf20eb28a72a5dcc4e68c24"
+      "browser_download_url": "https://github.com/zeithub-team/sattella-releases/releases/download/v0.3.1/zeithub.sattella-setup.exe",
+      "size": 192727590,
+      "digest": "sha256:77a446dd0f9ad861e16366ada9df132f66223c84f2dc23c16f133026aae20108"
      }
     ]
    }
