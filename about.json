@@ -53,6 +53,12 @@
       "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.0350/zeithub.grunner-setup.exe",
       "size": 218020700,
       "digest": "sha256:e635cbf76541a105cd7bc7f72accad83f99fc28d803b149c7007c1c8ccb250a9"
+     },
+     {
+      "name": "zeithub.grunner.exe",
+      "browser_download_url": "https://github.com/zeithub-team/grunner-releases/releases/download/v2027.1.1.0350/zeithub.grunner.exe",
+      "size": 145898050,
+      "digest": "sha256:0c97abee17242ca2328ccc10ab2bcdb6abe3bdb1dcffe28a9f59c78fd28804b6"
      }
     ]
    }
